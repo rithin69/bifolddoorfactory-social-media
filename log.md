@@ -87,3 +87,13 @@ Each weekly run adds an entry here: what it drafted, what it skipped and why.
 - The owner asked for music on the TikTok video. Royalty-free music sites (pixabay.com, incompetech.com, freemusicarchive.org, bensound.com, archive.org) are blocked by the environment's network policy (proxy CONNECT 403), so an original 14 s chill-house track was synthesised in Python/numpy (120 BPM, Am-F-C-G, kick/hats/clap/bass/pad/pluck, -13 LUFS, peak -1 dB): no licence issues.
 - New file on media-2026-11-23: 2026-11-23-schuco-bifold-v2-music-9x16.mp4 (same video as v1 with the track; URL 200).
 - New TikTok draft 6b0561b8e860c84f09c8f68c, Tue 2026-11-24 18:00, same caption as the silent video draft. The silent TikTok video draft 6b0478bde3def5d8b75116ce was left in place for the owner to delete.
+
+## 2026-11-29
+- One new Idea: 6b0c5f0e9de6499d388ca725 ("Cor Vision slim line sliding door. 20mm sight line. Moving corner post..."), 5 photos, all used.
+- Order: outside, corner slid open (photo 1); outside corner, closed (3); front, closed (2); inside looking out to the garden (4); two black aluminium single doors in the stone wall (5, a detail from the same job). Building site: gravel, rubble, Heras fencing, VMZinc wrap still on the fascia; a worker on the roof of the house in photo 1 and the photographer's reflection in the glass in photo 2.
+- Slot: Tue 2026-12-01 18:00 Europe/London (GMT).
+- Captions: "20mm sight lines and a corner that opens right up." Cor Vision slimline sliders, moving corner post, less frame more glass, RAL 9005 black, made and fitted by us, sample in the West Drayton showroom; home website. No place given, so no place hashtag.
+- Drafts: Instagram 6b0c5fb1ccd886702814cfe5 (5-photo carousel), Facebook 6b0c5fb87409e3e862984216, TikTok 6b0c5fbe29c771e720c11aeb.
+- Edits (mixed shapes, so --feed auto: landscape photos shown whole on a blurred 4:5 background, the portrait one cropped 4:5 keeping 100% of the structure; TikTok whole on black 9:16): 1 rotate 0.85, keystone 0.087, highlights 0.3, contrast 1.08, saturation 1.06, clarity 0.5; 3 highlights 0.35, contrast 1.08, saturation 1.06, clarity 0.5; 2 highlights 0.3, contrast 1.08, saturation 1.06, clarity 0.5; 4 shadows 0.35, highlights 0.4, clarity 0.4, saturation 1.04; 5 rotate -3.07, keystone -0.11, highlights 0.35, clarity 0.5, saturation 1.04.
+- Media branch: media-2026-11-29 (all 10 URLs 200 image/jpeg).
+- Step 9: media-2026-11-17 is 12 days old and media-2026-11-23 is 6 days old (neither older than 14 days); nothing deleted.
