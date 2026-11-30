@@ -99,3 +99,7 @@ Each weekly run adds an entry here: what it drafted, what it skipped and why.
 - Step 9: media-2026-11-17 is 12 days old and media-2026-11-23 is 6 days old (neither older than 14 days); nothing deleted.
 - Update, same run: the owner asked for a better Instagram caption, better pictures and music, and to keep it a post (not a Reel). New brighter edits from the same photos (contrast 1.05-1.1, saturation 1.06-1.1, warmth 0.015-0.02, brightness 1.03-1.06 on top of the settings above). Instagram and Facebook now use a 4:3 landscape carousel (1080x810), so the 4 landscape photos fill the frame; only the portrait door photo has blurred side bars. TikTok uses the new edits whole on black 9:16. Files *-v2-feed.jpg / *-v2-9x16.jpg on media-2026-11-29 (all 10 URLs 200 image/jpeg). Edited the 3 drafts in place (same ids). New Instagram caption hook: "Less frame, more glass, and a corner that opens right up."
 - Music: Buffer can't attach music to an Instagram or TikTok photo post (the platforms only allow it in their own apps), so none was added. Options: switch the Instagram draft to a Buffer reminder and add music in the Instagram app when posting, or add it after posting.
+
+## 2026-11-30
+- No new ideas. The 3 Ideas in Buffer (6b0c5f0e9de6499d388ca725 Cor Vision sliders, 6b04768ace940b72146d6d4a Schüco 75FD, 6afc65f888fced41c344cb52 art deco Cortizo) were all handled in earlier runs. No drafts created.
+- Step 9: media-2026-11-17 is 13 days old, media-2026-11-23 is 7 days old and media-2026-11-29 is 1 day old (none older than 14 days); nothing deleted.
