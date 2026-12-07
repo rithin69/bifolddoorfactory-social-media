@@ -103,3 +103,7 @@ Each weekly run adds an entry here: what it drafted, what it skipped and why.
 ## 2026-11-30
 - No new ideas. The 3 Ideas in Buffer (6b0c5f0e9de6499d388ca725 Cor Vision sliders, 6b04768ace940b72146d6d4a Schüco 75FD, 6afc65f888fced41c344cb52 art deco Cortizo) were all handled in earlier runs. No drafts created.
 - Step 9: media-2026-11-17 is 13 days old, media-2026-11-23 is 7 days old and media-2026-11-29 is 1 day old (none older than 14 days); nothing deleted.
+
+## 2026-12-07
+- No new ideas. The 3 Ideas in Buffer (6b0c5f0e9de6499d388ca725 Cor Vision sliders, 6b04768ace940b72146d6d4a Schüco 75FD, 6afc65f888fced41c344cb52 art deco Cortizo) were all handled in earlier runs. No drafts created.
+- Step 9: media-2026-11-17 is 20 days old. Of its 9 recorded posts, 3 are sent (6afc7bc3afa176f59997412b Instagram, 6afc7bcb7a7b613f168c39fb Facebook, 6afc7bd37a7b613f168c3fc6 TikTok) and 6 were deleted by the owner (6afc3e9e…, 6afc3ea2…, 6afc3ea6…, 6afc482b…, 6afc4830…, 6afc4835…: Buffer returns "not found"), so all done; branch media-2026-11-17 deleted. media-2026-11-23 (14 days, not more than 14) and media-2026-11-29 (8 days) left alone.
