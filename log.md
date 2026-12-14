@@ -125,3 +125,11 @@ Each weekly run adds an entry here: what it drafted, what it skipped and why.
 - Drafts: Instagram 6b1d85aee4127730e174bd60 (4-photo carousel), Facebook 6b1d85b3bc9ba00e327c3446, TikTok 6b1d85b9669944ad5fe8e52c.
 - Edits (all landscape, --feed native then padded with thin black bars to exactly 1080x810 so the carousel shapes match and nothing is cropped; TikTok whole on black 9:16): 6 rotate 0.97, keystone -0.068, highlights 0.2, contrast 1.07, saturation 1.06, clarity 0.5; 1 keystone -0.065, highlights 0.2, contrast 1.07, saturation 1.06, clarity 0.5; 5 rotate 1.08, keystone -0.041, shadows 0.3, highlights 0.4, clarity 0.4; 3 shadows 0.3, highlights 0.4, clarity 0.4.
 - Media branch: media-2026-12-12 (all 8 URLs 200 image/jpeg).
+
+## 2026-12-14
+- No new ideas. The 3 Ideas in Buffer (6b0c5f0e9de6499d388ca725 Cor Vision sliders, 6b04768ace940b72146d6d4a Schüco 75FD, 6afc65f888fced41c344cb52 art deco Cortizo) were all handled in earlier runs. No drafts created.
+- Step 9: three media branches are more than 14 days old and all their posts are done:
+  - media-2026-11-17 (27 days): checked on 2026-12-07, all sent or deleted by the owner.
+  - media-2026-11-23 (21 days): 6b0478b5… Instagram Reel, 6b0478ba… Facebook and 6b0561b8… TikTok sent; 6b0476f2…, 6b0476f8…, 6b0476fd… and 6b0478bd… deleted by the owner ("not found").
+  - media-2026-11-29 (15 days): 6b0c5fb1… Instagram, 6b0c5fb8… Facebook, 6b0c5fbe… TikTok all sent.
+  Deleting them failed: `git push origin --delete <branch>` returned "send-pack: unexpected disconnect while reading sideband packet / fatal: the remote end hung up unexpectedly" for each, and all three branches are still on GitHub. This is the second week in a row that branch deletion from the scheduled run has been refused; it needs deleting by hand on GitHub or a change to the session's git permissions. media-2026-12-08 (6 days) and media-2026-12-12 (2 days) left alone.
