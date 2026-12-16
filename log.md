@@ -133,3 +133,11 @@ Each weekly run adds an entry here: what it drafted, what it skipped and why.
   - media-2026-11-23 (21 days): 6b0478b5… Instagram Reel, 6b0478ba… Facebook and 6b0561b8… TikTok sent; 6b0476f2…, 6b0476f8…, 6b0476fd… and 6b0478bd… deleted by the owner ("not found").
   - media-2026-11-29 (15 days): 6b0c5fb1… Instagram, 6b0c5fb8… Facebook, 6b0c5fbe… TikTok all sent.
   Deleting them failed: `git push origin --delete <branch>` returned "send-pack: unexpected disconnect while reading sideband packet / fatal: the remote end hung up unexpectedly" for each, and all three branches are still on GitHub. This is the second week in a row that branch deletion from the scheduled run has been refused; it needs deleting by hand on GitHub or a change to the session's git permissions. media-2026-12-08 (6 days) and media-2026-12-12 (2 days) left alone.
+
+## 2026-12-16 (owner request in chat)
+- 6 photos sent in chat (not a Buffer Idea): "Cor vision slimline sliding doors. Art deco look with 20mm interlocks with matching 20mm art deco bars. Designed - Manufactured - installation by Bdf. More than bifold doors." All 6 used. Recorded as chat-2026-12-16-corvision-artdeco.
+- Owner asked for no cropping and no black or blurred backgrounds. All photos are 4:3 landscape, so --feed native with --rotate 0 --keystone 0 (straightening trims the edges and changes the size). All six come out at exactly 1080x810, whole, nothing cut off. No 9:16 versions: TikTok gets the same 4:3 photos.
+- Order: inside, closed, full art deco grid (photo 6); outside closed (5); outside, one panel open (3); outside, partly open (4); inside, partly open (1); inside, wide open (2). Building site in all: rubble, timber and sand in the garden, tools and bags inside. The photographer's reflection is visible in the glass in the two outside closed/partly-open shots.
+- Edits: inside shadows 0.3, highlights 0.35, clarity 0.4, saturation 1.04; outside highlights 0.2-0.25, contrast 1.07, saturation 1.06, clarity 0.5.
+- Media branch: media-2026-12-16 (all 6 URLs 200 image/jpeg).
+- Not drafted: the Buffer connector's tools failed to load in this session, so no Buffer drafts were created. Planned slot Thu 2026-12-17 18:00 Europe/London. Captions written (hook: "Art deco style, without the heavy frames."), ready to post next session.
