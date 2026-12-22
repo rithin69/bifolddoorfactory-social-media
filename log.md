@@ -146,3 +146,11 @@ Each weekly run adds an entry here: what it drafted, what it skipped and why.
 
 ## 2026-12-21
 - Stopped at step 1: the Buffer connector was connected but its tools failed to load in this scheduled session (retried after waiting), so Ideas could not be read and no drafts were created. Nothing else was changed. Step 9 (media branch clean-up) also needs Buffer to check post status, so it was skipped. Next run will try again.
+
+## 2026-12-22 (owner request in chat)
+- 3 photos sent in chat (not a Buffer Idea): "Replacement windows throughout this Victorian property... Sleek black minimalist frame work. All dressed Ral colour 9005. Surveyed - manufactured - installation by the team at BDF. Do you have a project ready to start in 2027? ... More than bifold doors." All 3 used. Recorded as chat-2026-12-22-victorian-windows. No place given.
+- Order: whole front of the house (1), ground-floor bay front-on (2), bay corner at an angle (3). The house number plaque by the front door is visible but soft in photo 1 (small, not clearly readable); a Yale alarm box and the gravel drive are in view. Photo 3 is small (793x1472) so slightly soft once enlarged.
+- Edits (mixed shapes, --feed auto): 1 highlights 0.2, contrast 1.05, clarity 0.4 (4:5 crop keeps 100%; TikTok whole on black); 2 contrast 1.06, saturation 1.03, clarity 0.45 (landscape whole on a blurred 4:5 background; TikTok whole on black); 3 rotate 0.95, keystone 0.114, auto 0, shadows 0.2, clarity 0.35 (whole on a blurred 4:5 background; 9:16 crop keeps 100%).
+- Captions: hook "Every window replaced on this Victorian house." RAL 9005 slim black frames, surveyed/made/fitted by BDF, 2027 projects, "More than bifold doors"; home website. Note: the hashtag pool has no window tags.
+- Media branch: media-2026-12-22 (all 6 URLs 200 image/jpeg).
+- Not drafted: the Buffer connector's tools failed to load again. Planned slot Thu 2026-12-24 18:00 Europe/London. Edited photos and captions sent to the owner to post by hand.
