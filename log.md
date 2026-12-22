@@ -154,3 +154,4 @@ Each weekly run adds an entry here: what it drafted, what it skipped and why.
 - Captions: hook "Every window replaced on this Victorian house." RAL 9005 slim black frames, surveyed/made/fitted by BDF, 2027 projects, "More than bifold doors"; home website. Note: the hashtag pool has no window tags.
 - Media branch: media-2026-12-22 (all 6 URLs 200 image/jpeg).
 - Not drafted: the Buffer connector's tools failed to load again. Planned slot Thu 2026-12-24 18:00 Europe/London. Edited photos and captions sent to the owner to post by hand.
+- Update, same day: the owner asked for black backgrounds (Instagram was adding its own background to the blurred-background versions). Added a `--feed black` option to scripts/edit.py (whole photo on a plain black 4:5 background) and re-made all 3 feed photos with it, same edit settings. Replaced the -feed.jpg files on media-2026-12-22 and sent them to the owner. TikTok versions unchanged.

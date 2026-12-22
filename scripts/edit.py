@@ -32,7 +32,8 @@ through a door frame or mullion when they can avoid it.
 
 --feed       auto (default) = 4:5 crop when the structure fits, else fit;
              crop = always crop to 4:5 around the structure; fit = whole
-             photo on a blurred 4:5 background; native = the photo's own
+             photo on a blurred 4:5 background; black = whole photo on a
+             plain black 4:5 background; native = the photo's own
              shape, 1080 wide (landscape or square photos only)
 --tall       auto (default) = 9:16 crop when the structure fits, else fit
 --focus      only if the automatic crop chose badly: the subject's centre as
@@ -483,7 +484,7 @@ def main():
         p.add_argument(f'--{k}', type=float)
     p.add_argument('--auto', type=int, choices=[0, 1])
     p.add_argument('--sharpen', type=int, choices=[0, 1])
-    p.add_argument('--feed', choices=['auto', 'crop', 'fit', 'native'])
+    p.add_argument('--feed', choices=['auto', 'crop', 'fit', 'black', 'native'])
     p.add_argument('--tall', choices=['auto', 'crop', 'fit', 'blur'])
     p.add_argument('--out', default='ready')
     a = p.parse_args()
@@ -541,6 +542,9 @@ def main():
     elif s['feed'] == 'fit':
         feed, size = fit_frame(img, FEED_SIZE), FEED_SIZE
         report['feed_used'] = 'fit: whole photo on a blurred 4:5 background'
+    elif s['feed'] == 'black':
+        feed, size = fit_frame(img, FEED_SIZE, 'black'), FEED_SIZE
+        report['feed_used'] = 'black: whole photo on a plain black 4:5 background'
     else:
         if a.focus:
             fx, fy = (min(max(float(v), 0.0), 1.0) for v in a.focus.split(','))
